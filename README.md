@@ -1,0 +1,2 @@
+# aico
+exploring ai
